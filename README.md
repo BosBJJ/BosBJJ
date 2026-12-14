@@ -25,6 +25,7 @@ backend development, Linux, and security.
 |---|---|
 | [NeoCortex](https://github.com/BosBJJ/neocortex) | Local-first, encrypted knowledge vault for organizing, searching, and studying course materials. |
 | [Infinitutor](https://github.com/BosBJJ/infinitutor) | Adaptive mathematics learning platform with procedural problem generation and personalized learning paths. |
+| [EcoLab](https://github.com/BosBJJ/ecolab) | Offline-first progressive web app for ecological jiu-jitsu class planning, attendance, and training analytics. |
 
 These projects were developed through human-directed AI coding
 agents. I defined requirements, directed development, evaluated
